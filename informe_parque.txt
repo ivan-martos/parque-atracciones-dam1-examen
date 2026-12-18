@@ -1,0 +1,17 @@
+# ATRACCIONES
+- Mecanica - Atraccion nombre: la Noria, abierta: si, capacidadMaxima: 20, categoria; FAMILIAR fechaUltimaRevision: 2026-04-01
+- Juego - Atraccion nombre: pescar patitos, abierta: si, capacidadMaxima: 1, categoria; INFANTIL valorPremio: 1.0
+-MontaniaRusa - - Mecanica - Atraccion nombre: Black Mountain, abierta: no, capacidadMaxima: 12, categoria; GRAN_ADRENALINA fechaUltimaRevision: 2026-04-15 loopings: 5
+- Mecanica - Atraccion nombre: black montain, abierta: si, capacidadMaxima: 10, categoria; GRAN_ADRENALINA fechaUltimaRevision: 2026-04-10
+-MontaniaRusa - - Mecanica - Atraccion nombre: black montain, abierta: si, capacidadMaxima: 10, categoria; GRAN_ADRENALINA fechaUltimaRevision: 2026-04-10 loopings: 5
+- Juego - Atraccion nombre: pescando percachuses, abierta: si, capacidadMaxima: 2, categoria; INFANTIL valorPremio: 10.5
+# ATRACCIONES
+- Mecanica - Atraccion nombre: la Noria, abierta: si, capacidadMaxima: 20, categoria; FAMILIAR fechaUltimaRevision: 2026-04-01
+- Juego - Atraccion nombre: pescar patitos, abierta: si, capacidadMaxima: 1, categoria; INFANTIL valorPremio: 1.0
+-MontaniaRusa - - Mecanica - Atraccion nombre: Black Mountain, abierta: no, capacidadMaxima: 12, categoria; GRAN_ADRENALINA fechaUltimaRevision: 2026-04-15 loopings: 5
+- Mecanica - Atraccion nombre: perico, abierta: si, capacidadMaxima: 10, categoria; GRAN_ADRENALINA fechaUltimaRevision: 2026-05-02
+-MontaniaRusa - - Mecanica - Atraccion nombre: perico, abierta: si, capacidadMaxima: 10, categoria; GRAN_ADRENALINA fechaUltimaRevision: 2026-05-02 loopings: 5
+# ATRACCIONES
+- Mecanica - Atraccion nombre: la Noria, abierta: si, capacidadMaxima: 20, categoria; FAMILIAR fechaUltimaRevision: 2026-04-01
+- Juego - Atraccion nombre: pescar patitos, abierta: si, capacidadMaxima: 1, categoria; INFANTIL valorPremio: 1.0
+-MontaniaRusa - - Mecanica - Atraccion nombre: Black Mountain, abierta: no, capacidadMaxima: 12, categoria; GRAN_ADRENALINA fechaUltimaRevision: 2026-04-15 loopings: 5
